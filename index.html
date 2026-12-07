@@ -327,6 +327,33 @@ nav{top:max(7px,env(safe-area-inset-top));right:max(7px,env(safe-area-inset-righ
   #stars .face-row{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   #pad{z-index:36} #promptWrap{z-index:35} nav{z-index:34} #stars{z-index:20}
 }
+
+/* MOBILE LANDSCAPE FIXED CONTROL ZONES V3 */
+@media (pointer:coarse) and (max-width:740px) and (orientation:landscape){
+  /* Four reserved HUD zones: status TL, menu TR, movement BL, actions BR. */
+  #topLeft{left:max(8px,env(safe-area-inset-left))!important;top:max(8px,env(safe-area-inset-top))!important;width:145px!important;max-width:145px!important;z-index:30!important}
+  #stars{left:max(8px,env(safe-area-inset-left))!important;right:auto!important;top:max(116px,calc(env(safe-area-inset-top) + 108px))!important;width:118px!important;max-width:118px!important;z-index:20!important}
+  nav{left:auto!important;right:max(8px,env(safe-area-inset-right))!important;top:max(8px,env(safe-area-inset-top))!important;bottom:auto!important;width:126px!important;max-width:126px!important;grid-template-columns:repeat(3,40px)!important;z-index:34!important}
+  #pad{left:max(8px,env(safe-area-inset-left))!important;right:auto!important;bottom:max(8px,env(safe-area-inset-bottom))!important;top:auto!important;width:auto!important;max-width:46vw!important;z-index:36!important}
+  #joy{flex:0 0 92px!important}
+  .pad-btns{max-width:126px!important;display:grid!important;grid-template-columns:repeat(2,minmax(54px,1fr))!important;align-content:end!important}
+  .pad-btns button{min-width:54px!important;max-width:62px!important;height:36px!important}
+  #gps{right:max(8px,env(safe-area-inset-right))!important;bottom:max(8px,env(safe-area-inset-bottom))!important;width:88px!important;z-index:18!important}
+  #dash{right:max(104px,calc(env(safe-area-inset-right) + 104px))!important;bottom:max(8px,env(safe-area-inset-bottom))!important;max-width:24vw!important;z-index:19!important}
+  #promptWrap{left:50%!important;right:auto!important;transform:translateX(-50%)!important;bottom:max(8px,env(safe-area-inset-bottom))!important;width:min(38vw,270px)!important;max-width:min(38vw,270px)!important;z-index:35!important;pointer-events:none!important}
+  #prompt,#promptAlt{max-width:100%!important}
+  #note{left:50%!important;right:auto!important;transform:translateX(-50%)!important;bottom:52px!important;width:min(36vw,260px)!important;max-width:min(36vw,260px)!important;z-index:17!important;pointer-events:none!important}
+  #hotbar{display:none!important}
+}
+@media (pointer:coarse) and (max-width:580px) and (orientation:landscape){
+  #topLeft{width:132px!important;max-width:132px!important}#topLeft header{max-width:132px!important}#vitals{width:132px!important}
+  #stars{top:max(108px,calc(env(safe-area-inset-top) + 100px))!important;width:110px!important;max-width:110px!important}
+  nav{width:83px!important;max-width:83px!important;grid-template-columns:repeat(2,40px)!important}
+  #joy{width:82px!important;height:82px!important;flex-basis:82px!important}
+  .pad-btns{max-width:116px!important}.pad-btns button{min-width:50px!important;max-width:56px!important;height:34px!important;font-size:9px!important}
+  #gps{width:78px!important}#dash{right:max(94px,calc(env(safe-area-inset-right) + 94px))!important;max-width:22vw!important}
+  #promptWrap{width:34vw!important;max-width:34vw!important}#note{width:32vw!important;max-width:32vw!important}
+}
 /* UI PREMIUM */
   :root{--ui-radius:18px;--ui-glow:0 0 30px rgba(34,211,238,.18);--ui-gradient:linear-gradient(135deg,#22d3ee,#34d399 48%,#fbbf24)}
   #panel,#phone,#atlas{border:1px solid rgba(255,255,255,.16)!important;box-shadow:0 30px 90px rgba(0,0,0,.52),var(--ui-glow)!important;backdrop-filter:blur(22px) saturate(145%);-webkit-backdrop-filter:blur(22px) saturate(145%)}
