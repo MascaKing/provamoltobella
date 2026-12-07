@@ -354,6 +354,11 @@ nav{top:max(7px,env(safe-area-inset-top));right:max(7px,env(safe-area-inset-righ
   #gps{width:78px!important}#dash{right:max(94px,calc(env(safe-area-inset-right) + 94px))!important;max-width:22vw!important}
   #promptWrap{width:34vw!important;max-width:34vw!important}#note{width:32vw!important;max-width:32vw!important}
 }
+
+/* MOBILE: hide known/unknown face indicator */
+@media (pointer:coarse) and (max-width:740px){
+  #stars .face-row{display:none!important}
+}
 /* UI PREMIUM */
   :root{--ui-radius:18px;--ui-glow:0 0 30px rgba(34,211,238,.18);--ui-gradient:linear-gradient(135deg,#22d3ee,#34d399 48%,#fbbf24)}
   #panel,#phone,#atlas{border:1px solid rgba(255,255,255,.16)!important;box-shadow:0 30px 90px rgba(0,0,0,.52),var(--ui-glow)!important;backdrop-filter:blur(22px) saturate(145%);-webkit-backdrop-filter:blur(22px) saturate(145%)}
